@@ -26,14 +26,18 @@ E-commerce em microsserviços que estou construindo com a formação da AlgaWork
 
 [**Ver o código do AlgaShop**](https://github.com/marcello222/ms-algashop-meta)
 
-## Outros projetos
+## Projetos da Pós Tech FIAP
+
+Trabalhos feitos em grupo, um por fase da pós-graduação.
 
 | Projeto | O que mostra | Stack |
 |---|---|---|
-| **[Parking Meter](https://github.com/marcello222/parking-meter)** | Parquímetro digital com cobrança por hora ou período fixo e aviso de expiração. Projeto em grupo da Pós Tech FIAP. | Java 17, Spring Boot, MongoDB, AWS SNS, Docker |
-| **[MS Client](https://github.com/marcello222/ms-client)** | Microsserviço de clientes com testes unitários, de integração, ponta a ponta e BDD. | Java 17, Spring Boot, PostgreSQL, Eureka, Resilience4j, Cucumber |
-| **[Desafio iFood](https://github.com/marcello222/desafio-ifood-aws)** | Catálogo de produtos que publica as mudanças em um tópico SNS. | Java 17, Spring Boot, MongoDB, AWS SNS |
-| **[ReverseLog](https://github.com/marcello222/reversLog)** | API de logística reversa: pedidos, garantia e reembolso. Projeto da Pós Tech FIAP. | Java 11, Spring Boot, PostgreSQL |
+| **[Gestão de Pedidos](https://github.com/Felipewiiu/MICROSSERVICES-TEC_CHALLENGE_MAIN)** (fase 4) | Sistema em microsserviços: clientes, catálogo, pedidos e logística, com API Gateway e Eureka. O serviço de clientes está no meu [ms-client](https://github.com/marcello222/ms-client). | Java 17, Spring Cloud, PostgreSQL, Docker |
+| **[Restaurantes](https://github.com/Kleuber7/RestaurantManagement)** (fase 3) | API de cadastro, reserva de mesas e avaliações, com testes de integração, BDD e carga. | Java 17, Spring Boot, PostgreSQL, Cucumber, Gatling |
+| **[Parking Meter](https://github.com/marcello222/parking-meter)** (fase 2) | Parquímetro digital com cobrança por hora ou período fixo e aviso de expiração. | Java 17, Spring Boot, MongoDB, AWS SNS, Docker |
+| **[ReverseLog](https://github.com/marcello222/reversLog)** (fase 1) | API de logística reversa: pedidos, garantia e reembolso. | Java 11, Spring Boot, PostgreSQL |
+
+Também fiz o [Desafio iFood](https://github.com/marcello222/desafio-ifood-aws), um catálogo de produtos que publica as mudanças em um tópico AWS SNS.
 
 ## Experiência
 
