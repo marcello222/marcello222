@@ -1,51 +1,56 @@
+<img src="assets/hero.svg" width="100%" alt="Marcello Eduardo, Desenvolvedor Full Stack Java. Animação: erros de uma fila são agrupados por IA e viram cards de incidente, problema e request.">
 
+Sou desenvolvedor full stack Java, com foco em back-end e cerca de 5 anos de experiência em microsserviços, APIs REST, nuvem e Angular. Hoje estou no **BTG Pactual**, na plataforma da corretora de seguros, onde cuido da estabilidade e da evolução de sistemas críticos em produção.
 
-<!--
-### Hi there 👋
-**marcello2221/marcello2221** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-FF8A3D?style=for-the-badge)](https://www.linkedin.com/in/marcello-dev-backend-fullstack/)
+[![Medium](https://img.shields.io/badge/Medium-12262B?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@MarcelloEduardo-dev)
 
-Here are some ideas to get you started:
+## IA no meu dia a dia
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Criei agents e skills de IA que reduzem o trabalho manual da sustentação. Eles:
 
-# Olá, me chamo Marcello Eduardo!: 👨‍💻
+- varrem as DLQs na nuvem em busca de mensagens com falha;
+- agrupam os erros do Datadog que têm a mesma causa;
+- abrem os cards de incidente, problema e request.
 
-About me
+## Projeto em destaque: AlgaShop
 
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/marcello-eduardo-58ba40208//)](https://www.linkedin.com/in/marcello-eduardo-58ba40208//)
+E-commerce em microsserviços que estou construindo com a formação da AlgaWorks. O primeiro serviço é o de pedidos, modelado com Domain-Driven Design.
 
+- **Domínio rico:** `Order` é a raiz do agregado, e valores como `Money`, `Quantity` e `Email` são value objects.
+- **Regras protegidas:** cada mudança de status do pedido passa por validação e tem exceções próprias.
+- **Testes:** as regras de pedido e de cliente têm testes unitários.
+- **Próximos passos:** persistência, novos microsserviços e deploy na AWS.
 
-Seja muito bem-vindo, é muito bom ter você por aqui, espero que goste dos projetos que irá encontrar em meu Github! 🙌🏼 Sou estudante 🤓 de Técnologia da informação, meu foco de trabalho e estudos são em Java, Spring, MySql, Docker, Kubernetes e DevOps.
+**Stack:** Java 21, Spring Boot 3, Gradle, JUnit
 
-No momento estou estudando programação na Alura- [Courses](https://cursos.alura.com.br/user/marcelloeduardo222) nesse link terá acesso aos meus diplomas. 😎 Sempre fui apaixonado por Tecnologia, em nome de um objetivo maior, o da realização profissional.
+[**Ver o código do AlgaShop**](https://github.com/marcello222/ms-algashop-meta)
 
-## 
-<div style="display: inline_block"><br>
- 
- <img align="center" alt="Marcello-Java" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
- <img align="center" alt="Marcello-Spring" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg">
- <img align="center" alt="Marcello-JS" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
- <img align="center" alt="Marcello-CSS3" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">                      <img align="center" alt="Marcello-Agular" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg">  
- <img align="center" alt="Marcello-html" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"> 
- <img align="center" alt="Marcello-apache" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apache/apache-original-wordmark.svg">     
- <img align="center" alt="Marcello-MySql" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg">
- <img align="center" alt="Marcello-Dcoker" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg">
- <img align="center" alt="Marcello-AWS" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg">
- </div> 
-                            
-                                                
- ##       
- 
- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=marcello222&layout=compact)](https://github.com/marcello222/github-readme-stats)
- ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=marcello222&theme=dark&show_icons=true)
+## Outros projetos
 
-##
+| Projeto | O que mostra | Stack |
+|---|---|---|
+| **[Parking Meter](https://github.com/marcello222/parking-meter)** | Parquímetro digital com cobrança por hora ou período fixo e aviso de expiração. Projeto em grupo da Pós Tech FIAP. | Java 17, Spring Boot, MongoDB, AWS SNS, Docker |
+| **[MS Client](https://github.com/marcello222/ms-client)** | Microsserviço de clientes com testes unitários, de integração, ponta a ponta e BDD. | Java 17, Spring Boot, PostgreSQL, Eureka, Resilience4j, Cucumber |
+| **[Desafio iFood](https://github.com/marcello222/desafio-ifood-aws)** | Catálogo de produtos que publica as mudanças em um tópico SNS. | Java 17, Spring Boot, MongoDB, AWS SNS |
+| **[ReverseLog](https://github.com/marcello222/reversLog)** | API de logística reversa: pedidos, garantia e reembolso. Projeto da Pós Tech FIAP. | Java 11, Spring Boot, PostgreSQL |
 
+## Experiência
+
+- **BTG Pactual**, desde 2022: desenvolvimento full stack com Java, Angular e AWS e, a partir de 2025, sustentação e observabilidade em seguros.
+- **Valemobi**, 2021 a 2022: APIs REST e serviços back-end com Java, Kotlin e Spring Boot.
+
+## Formação
+
+- Pós-graduação em Arquitetura e Desenvolvimento Java, FIAP
+- Pós-graduação em Engenharia de Software com Java + IA, UNIPDS (cursando)
+
+## Tecnologias
+
+**Back-end:** Java, Kotlin, Spring Boot, Quarkus, APIs REST<br>
+**Arquitetura:** microsserviços, eventos e mensageria (SQS/SNS), DDD, Clean Architecture<br>
+**Nuvem:** AWS (Lambda, S3, SQS, SNS), Azure, Docker<br>
+**Observabilidade:** Datadog, Grafana, análise de causa raiz<br>
+**IA aplicada:** IA generativa, agents e skills para automação<br>
+**Dados e testes:** PostgreSQL, MongoDB, JUnit, Mockito, Cucumber<br>
+**Front-end:** Angular, TypeScript
