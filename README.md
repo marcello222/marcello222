@@ -5,16 +5,6 @@ Sou desenvolvedor full stack Java, com foco em back-end e cerca de 5 anos de exp
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-FF8A3D?style=for-the-badge)](https://www.linkedin.com/in/marcello-dev-backend-fullstack/)
 [![Medium](https://img.shields.io/badge/Medium-12262B?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@MarcelloEduardo-dev)
 
-## IA no meu dia a dia
-
-<img src="assets/sustentacao.svg" width="100%" alt="IA na sustentação. Animação: erros de uma fila são agrupados por IA e viram cards de incidente, problema e request.">
-
-Criei agents e skills de IA que reduzem o trabalho manual da sustentação. Eles:
-
-- varrem as DLQs na nuvem em busca de mensagens com falha;
-- agrupam os erros do Datadog que têm a mesma causa;
-- abrem os cards de incidente, problema e request.
-
 ## Projeto em destaque: AlgaShop
 
 E-commerce em microsserviços que estou construindo com a formação da AlgaWorks. O primeiro serviço é o de pedidos, modelado com Domain-Driven Design.
