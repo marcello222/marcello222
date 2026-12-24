@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Marcello Eduardo, Desenvolvedor Full Stack Java. Animação: erros de uma fila são agrupados por IA e viram cards de incidente, problema e request.">
+<img src="assets/hero.svg" width="100%" alt="Marcello Eduardo, Desenvolvedor Full Stack Java e Angular. Animação: a tela Angular chama o API Gateway, que distribui os pedidos para os microsserviços de clientes, catálogo e pedidos.">
 
 Sou desenvolvedor full stack Java, com foco em back-end e cerca de 5 anos de experiência em microsserviços, APIs REST, nuvem e Angular. Hoje estou no **BTG Pactual**, na plataforma da corretora de seguros, onde cuido da estabilidade e da evolução de sistemas críticos em produção.
 
@@ -6,6 +6,8 @@ Sou desenvolvedor full stack Java, com foco em back-end e cerca de 5 anos de exp
 [![Medium](https://img.shields.io/badge/Medium-12262B?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@MarcelloEduardo-dev)
 
 ## IA no meu dia a dia
+
+<img src="assets/sustentacao.svg" width="100%" alt="IA na sustentação. Animação: erros de uma fila são agrupados por IA e viram cards de incidente, problema e request.">
 
 Criei agents e skills de IA que reduzem o trabalho manual da sustentação. Eles:
 
