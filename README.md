@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Marcello Eduardo, Desenvolvedor Full Stack Java e Angular. Arquitetura alvo do AlgaShop na AWS: o front-end Angular passa pelo Load Balancer e pelo API Gateway com BFF até os microsserviços Product Catalog, Ordering e Billing no Amazon EKS, que trocam eventos pelo Amazon MSK e usam RDS PostgreSQL, MongoDB, ElastiCache, S3 e Secrets Manager. O serviço Ordering está em desenvolvimento; o restante é o alvo.">
+<img src="assets/hero.svg" width="100%" alt="Marcello Eduardo, Desenvolvedor Full Stack Java e Angular. Arquitetura alvo do AlgaShop na AWS: o Angular entra pelo Load Balancer em uma VPC e chega ao API Gateway e aos microsserviços Product Catalog, Ordering e Billing no Amazon EKS, com RDS, ElastiCache, MSK, MongoDB, S3, Secrets Manager, Parameter Store, IAM e ACM. O serviço Ordering está em desenvolvimento; o restante é o alvo.">
 
 Sou desenvolvedor full stack Java, com foco em back-end e cerca de 5 anos de experiência em microsserviços, APIs REST, nuvem e Angular. Hoje estou no **BTG Pactual**, na plataforma da corretora de seguros, onde cuido da estabilidade e da evolução de sistemas críticos em produção.
 
@@ -20,11 +20,14 @@ E-commerce em microsserviços que estou construindo na Formação Especialista M
 
 | Camada | Tecnologias | Patterns |
 |---|---|---|
-| Entrada | Load Balancer, Spring Cloud Gateway, OAuth2 | API Gateway, BFF, Service Discovery |
-| Serviços | Amazon EKS, Spring Boot | Arquitetura Hexagonal, Circuit Breaker |
-| Eventos | Amazon MSK (Kafka) | Saga, Outbox, Idempotência, Dead Letter |
-| Dados | RDS PostgreSQL, MongoDB, ElastiCache, S3 | |
-| Observabilidade | OpenTelemetry, Prometheus, Loki, Tempo | |
+| Entrada | Angular, Load Balancer, Spring Cloud Gateway, OAuth2 | API Gateway, BFF, Service Discovery |
+| Rede | Amazon VPC, subnets públicas e privadas, Internet Gateway, NAT Gateway | |
+| Serviços | Amazon EKS com node groups EC2, HPA e Helm, Spring Boot | Arquitetura Hexagonal, Circuit Breaker |
+| Eventos | Amazon MSK (Kafka), Debezium | Saga, Outbox, Idempotência, Dead Letter |
+| Dados | Amazon RDS (PostgreSQL), MongoDB, ElastiCache (Valkey), Amazon S3 | |
+| Segurança e configuração | AWS IAM, AWS ACM, Secrets Manager, Parameter Store | |
+| Infraestrutura e entrega | OpenTofu, Docker, GitLab CI/CD | |
+| Observabilidade | OpenTelemetry, Prometheus, Grafana, Loki, Tempo | |
 
 **Stack atual:** Java 21, Spring Boot 3, Gradle, JUnit
 

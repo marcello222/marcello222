@@ -1,27 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 794" role="img" aria-label="Marcello Eduardo e a arquitetura do AlgaShop">
-<title>Marcello Eduardo, Desenvolvedor Full Stack Java e Angular. Arquitetura alvo do AlgaShop na AWS, com o serviço Ordering em desenvolvimento.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 970" role="img" aria-label="Marcello Eduardo e a arquitetura do AlgaShop na AWS">
+<title>Arquitetura alvo do AlgaShop na AWS, com o serviço Ordering em desenvolvimento. Ícones: AWS Architecture Icons.</title>
 <style>
 text{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#F4EFE3;font-size:13px}
 .h{font-size:15px;font-weight:600}
 .s{font-size:12.5px;fill:#A9BDBB}
-.k{fill:#12262B}
-.b{fill:#1B363C;stroke:#3E5C60;stroke-width:1.5}
+.k{fill:#12262B}.g{fill:#3A5257}.m{text-anchor:middle}
+.q{font:600 14px Consolas,monospace;fill:#6FD3B5;text-anchor:middle}
+.b{fill:#1B363C;stroke:#4B696C;stroke-width:1.5}
 .c{fill:none;stroke:#4B696C;stroke-width:1.5}
 .on{fill:#F4EFE3;stroke:#6FD3B5;stroke-width:2.5}
-.z{fill:#162E33;stroke-width:1.5;stroke-dasharray:6 5}
-.i{fill:none;stroke:#12262B;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.z{fill:#6FD3B5;fill-opacity:.04;stroke-width:1.5;stroke-dasharray:6 5}
 .l{fill:none;stroke:#A9BDBB;stroke-width:2;marker-end:url(#a)}
-.o{fill:#FF8A3D}.y{fill:#F2C94C}.m{fill:#6FD3B5}.u{fill:#8FB8F0}
 circle[id]{stroke:#12262B;stroke-width:2}
-#p{offset-path:path("M129 332V403H254H430C462 403 462 344 494 344");animation:p 7s linear infinite both}
-#e{offset-path:path("M642 462V498");animation:e 7s linear infinite both}
-#d{offset-path:path("M452 462V592");animation:e 7s linear infinite both}
-@keyframes p{0%{offset-distance:0;opacity:0}4%{opacity:1}46%{offset-distance:100%;opacity:1}49%,100%{offset-distance:100%;opacity:0}}
-@keyframes e{0%,50%{offset-distance:0;opacity:0}53%{opacity:1}76%{offset-distance:100%;opacity:1}80%,100%{offset-distance:100%;opacity:0}}
+#p{offset-path:path("M131 262V442H478");animation:p 7s linear infinite both}
+#e{offset-path:path("M502 592V616");animation:e 7s linear infinite both}
+@keyframes p{0%{offset-distance:0;opacity:0}4%{opacity:1}56%{offset-distance:100%;opacity:1}59%,100%{offset-distance:100%;opacity:0}}
+@keyframes e{0%,62%{offset-distance:0;opacity:0}65%{opacity:1}80%{offset-distance:100%;opacity:1}84%,100%{offset-distance:100%;opacity:0}}
 @media(prefers-reduced-motion:reduce){circle[id]{animation:none!important;display:none}}
 </style>
-<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#A9BDBB"/></marker></defs>
-<rect width="840" height="794" rx="10" fill="#12262B"/>
+<defs>
+<marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#A9BDBB"/></marker>
+<symbol id="vpc" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#8c4fff"/>
+<path fill="#fff" fill-rule="evenodd" d="m48 34-3.5-1.5V47c3.4-.8 3.5-4.7 3.5-5zm-5.5 13V32.4L39 34v8c0 .5.2 4.3 3.5 5m.6-17h.8l5.5 2.4a1 1 0 0 1 .6 1V42c0 2.4-1.4 7-6.6 7-5 0-6.4-4.6-6.4-7v-8.7q0-.6.6-1zm8.9.8L43.5 27 35 30.7V41s0 5 2.8 7.9a8 8 0 0 0 5.6 2.1c8.4 0 8.6-9.6 8.6-10zm2-.7v11c0 4-2.3 12-10.6 12q-4.4 0-7-2.8c-3.5-3.5-3.4-9-3.4-9.3V30a1 1 0 0 1 .6-1l9.5-4h.8l9.5 4.2a1 1 0 0 1 .6 1M19 38h11v2H19a9 9 0 0 1-9-8v-.6a8 8 0 0 1 6-8.1l-.1-.7c0-4.6 2.8-8.9 6.7-10.5 5-2 10.6-1.2 14.1 2.2q1.5 1.5 2.6 4a5 5 0 0 1 3.2-1.3c2.7 0 5.8 2.3 6.4 6q3.4.5 5 3.6l-1.8.9A5 5 0 0 0 48 25a1 1 0 0 1-1-1c-.2-3.2-2.7-5-4.5-5q-1.6 0-2.7 1.6a1 1 0 0 1-1.7-.3q-1.2-3-2.8-4.6c-2.9-2.8-7.7-3.5-12-1.8-3.5 1.5-5.4 5.5-5.4 8.7V24a1 1 0 0 1-.7 1c-2 .6-5.2 2-5.2 6.5v.4c.2 3.5 3.3 6.2 7 6.2"/></symbol>
+<symbol id="eks" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#ed7100"/>
+<path fill="#fff" fill-rule="evenodd" d="m37.7 25-5 6.3L38 38h-2.2L31 32v6h-2V25h2v5.2l4.5-5.2zM50 36.4l-6-3V25a1 1 0 0 0-.5-.9L35 19.4v-6.6l15 8.8zM51.5 20l-17-10a1 1 0 0 0-1.5.9v9q0 .6.5.9l8.5 4.7V34q0 .6.6.9l8 4a1 1 0 0 0 1 0q.4-.4.4-.9V21a1 1 0 0 0-.5-.9M32 51.8 15 41.4V21.6l14-8.8v6.6l-7.5 4.8a1 1 0 0 0-.5.8v13a1 1 0 0 0 .5.9l10 6a1 1 0 0 0 1 0L43 39l5 3zm18.5-10.7-7-4a1 1 0 0 0-1 0L32 42.8l-9-5.4V25.6l7.5-4.8a1 1 0 0 0 .5-.8v-9a1 1 0 0 0-1.5-.8l-16 10a1 1 0 0 0-.5.8v21q0 .5.5.9l18 11a1 1 0 0 0 1 0l18-11a1 1 0 0 0 0-1.8"/></symbol>
+<symbol id="elb" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#8c4fff"/>
+<path fill="#fff" fill-rule="evenodd" d="M23.5 42a10.5 10.5 0 1 1 0-21 10.5 10.5 0 0 1 0 21M48 48a3 3 0 1 1-6 0 3 3 0 0 1 6 0m-3-35a3 3 0 1 1 0 6 3 3 0 0 1 0-6m3 16a3 3 0 1 1 0 6 3 3 0 0 1 0-6m-12.1 4h7.2a5 5 0 0 0 4.9 4 5 5 0 0 0 0-10 5 5 0 0 0-4.9 4H36a13 13 0 0 0-.9-4.1l7.7-6.4a5 5 0 0 0 2.2.5 5 5 0 1 0-5-5 5 5 0 0 0 1.2 3.2l-7 5.8a12.5 12.5 0 1 0-.4 13.6l7.4 6.2A5 5 0 0 0 40 48a5 5 0 1 0 5-5 5 5 0 0 0-2.2.5l-8-6.6q.9-1.8 1.1-3.9"/></symbol>
+<symbol id="rds" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#c925d1"/>
+<path fill="#fff" fill-rule="evenodd" d="M54 11v8h-2v-5.6l-6.3 6.3-1.4-1.4 6.3-6.3H45v-2h8a1 1 0 0 1 1 1m-42 7.9h-2V11a1 1 0 0 1 1-1h8v2h-5.6l6.3 6.3-1.4 1.4-6.3-6.3zm7.7 26.8L13.4 52H19v2h-8a1 1 0 0 1-1-1v-8h2v5.6l6.3-6.3zm31.8-14c0-2.3-2.9-4.8-7.7-6.4l.7-1.9c5.7 2 9 5 9 8.4s-3.3 6.4-9 8.3l-.7-1.8c4.8-1.7 7.7-4 7.7-6.5m-39 0c0 2.3 2.7 4.7 7.2 6.3L19 40q-8.3-3.2-8.5-8.2c-.2-5 3.1-6.3 8.5-8.2l.7 1.9c-4.5 1.6-7.2 4-7.2 6.3M52 45h2v8a1 1 0 0 1-1 1h-8v-2h5.6l-6.3-6.3 1.4-1.4 6.3 6.3zM32 31.4c-5 0-7.9-1.3-8-2v-3.1c2.2 1 5.6 1.3 8 1.3s5.8-.3 8-1.3v3.2c-.1.6-3 1.9-8 1.9m0 5.7c-5 0-7.9-1.3-8-1.9V32c2 1 5 1.4 8 1.4s6-.5 8-1.4v3.2c-.1.6-3 2-8 2m0 5c-5 0-7.9-1.3-8-1.9v-2.6c2 1 5 1.4 8 1.4s6-.4 8-1.4v2.6c-.1.6-3 2-8 2m0-20.1c5 0 7.6 1.2 8 1.7-.4.5-3 1.7-8 1.7s-7.8-1.2-8-1.7c.2-.5 3-1.7 8-1.7m0-2c-3.7 0-10 .8-10 3.7v16.4c0 2.7 5.2 4 10 4s10-1.3 10-4V24c0-3-6.3-3.7-10-3.7"/></symbol>
+<symbol id="cache" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#c925d1"/>
+<path fill="#fff" fill-rule="evenodd" d="M40 35.3v-4.7c-2 1.1-5.1 1.6-8.3 1.6q-5.1 0-7.8-1.5v4.6c0 1 2.5 2.3 7.8 2.3 5.5 0 8.3-1.5 8.3-2.3m0 6.7v-4c-2 1.1-5.1 1.6-8.3 1.6q-5.1 0-7.8-1.5v4c0 .9 2.5 2.3 7.8 2.3 5.5 0 8.3-1.6 8.3-2.4m0 6.7v-4a17 17 0 0 1-8.3 1.7q-5.1 0-7.8-1.5v3.8c0 1 2.7 2.3 7.8 2.3 5.5 0 8.3-1.5 8.3-2.3M24 27.9c0 1 2.6 2.3 7.7 2.3 5.5 0 8.3-1.5 8.3-2.3 0-.9-2.8-2.4-8.3-2.4-5 0-7.8 1.4-7.8 2.4m18.2 0v20.8c0 3-5.3 4.3-10.4 4.3-6 0-9.8-1.7-9.8-4.3V27.9c0-2.7 3.9-4.4 9.8-4.4C36.8 23.5 42 25 42 28m11-10a1 1 0 0 0 1-1v-4a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1 1.5 1.5 0 0 1 0 3 1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h8v-2h-4v-2h4v-2h-5a1 1 0 0 0-1 1v3h-1V23a3.5 3.5 0 0 0 2.5-3.4 3.5 3.5 0 0 0-2.5-3.4V14h40v2.1a3.5 3.5 0 0 0-2.5 3.4A3.5 3.5 0 0 0 52 23v14h-1v-3a1 1 0 0 0-1-1h-5v2h4v2h-4v2h8a1 1 0 0 0 1-1V22a1 1 0 0 0-1-1 1.5 1.5 0 0 1 0-3m-31 5v-6a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h2v-2h-1V18h2v5zm24 6h-1v2h2a1 1 0 0 0 1-1V17a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v6h2v-5h2zm-6-7v-5a1 1 0 0 0-1-1h-5a1 1 0 0 0-1 1v4h2v-3h3v4zm-11-1v-3h-3v4h-2v-5a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v4z"/></symbol>
+<symbol id="msk" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#8c4fff"/>
+<path fill="#fff" fill-rule="evenodd" d="M29.4 29.6v-7.1h1.5v3.2l2.1-3.2h1.8l-2.5 3.3 2.7 3.8h-2l-2-3.4v3.4zM53 39.4l-.5.4a6 6 0 0 1-8 0l-1.1-.9a4.4 4.4 0 0 0-5.5 0l-1 1a6.5 6.5 0 0 1-8.1 0l-1-1a4.4 4.4 0 0 0-5.5 0l-1 1a6 6 0 0 1-4.1 1.4q-2.4 0-4-1.5l-.6-.4 1.3-1.5.5.4c1.5 1.3 4 1.3 5.5 0l1-.9c2.2-2 6-2 8.1 0l1 1c1.5 1.2 4.1 1.2 5.5 0l1.1-1a6 6 0 0 1 8 0l1.1 1c1.4 1.2 4 1.2 5.5 0l.5-.5zm-2 9.2 1.4 1.5-.5.5Q50 52 47.9 52c-2.3-.1-3-.5-4.1-1.5l-1-.9a4.4 4.4 0 0 0-5.5 0l-1 1c-2.3 1.9-6 1.9-8.1 0l-1-1a4.4 4.4 0 0 0-5.6 0l-1 1a6 6 0 0 1-8 0L12 50l1.3-1.5.5.4c1.5 1.3 4 1.3 5.5 0l1-.9c2.2-2 6-2 8.1 0l1 1c1.5 1.2 4 1.2 5.5 0l1-1c2.3-2 6-2 8.1 0l1 1a5 5 0 0 0 5.6 0zm0-5 1.4 1.5-.5.4Q50 47 47.9 47c-2.3 0-3-.5-4.1-1.5l-1-.9a4.4 4.4 0 0 0-5.5 0l-1 1c-2.3 1.9-6 1.9-8.1 0l-1-1a4.4 4.4 0 0 0-5.6 0l-1 1a6 6 0 0 1-8 0L12 45l1.3-1.5.5.4c1.5 1.3 4 1.3 5.5 0l1-.9c2.2-2 6-2 8.1 0l1 1c1.5 1.2 4 1.2 5.5 0l1-1c2.3-2 6-2 8.1 0l1 1a5 5 0 0 0 5.6 0zM20.2 30q1.4.1 1.5 1.5c.1 1.4-.6 1.5-1.5 1.5a1.5 1.5 0 0 1-1.4-1.5q.1-1.4 1.4-1.5m12-16q1.2.1 1.4 1.5-.2 1.4-1.5 1.5a1.5 1.5 0 0 1-1.5-1.5q.1-1.4 1.5-1.5m13.3 17.5q-.1 1.3-1.4 1.5a1.5 1.5 0 0 1-1.5-1.5q0-1.4 1.5-1.5 1.3.1 1.4 1.5M32 19q.8 0 1.5-.4l7.8 10.6a4 4 0 0 0-.8 1.8h-17a4 4 0 0 0-.8-1.8l7.8-10.6q.7.4 1.5.4M20.1 35q2.2-.1 3.2-2h17.5q.9 1.9 3 2a3.5 3.5 0 0 0 0-7l-.8.1-8-10.8a3.5 3.5 0 0 0-3-5.3 3.5 3.5 0 0 0-3 5.3L21 28l-.9-.1c-1.9 0-3.4 1.6-3.4 3.5S18.2 35 20 35"/></symbol>
+<symbol id="s3" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#7aa116"/>
+<path fill="#fff" fill-rule="evenodd" d="m47.8 34 .2-2c2.2 1.3 2.8 2 3 2.3q-.3.2-3.2-.5M30.5 21c-10.4 0-17.1-2.5-17.5-4.3v-.2c.3-1.1 6.1-4.5 17.5-4.5s17.1 3.4 17.5 4.5v.1c-.3 1.8-7 4.4-17.5 4.4m15.3 12.4a135 135 0 0 1-13.2-5.5 2 2 0 0 0-2-2 2 2 0 0 0-2.2 2.1 2.1 2.1 0 0 0 3.3 1.7c2.4 1.1 9 4.1 13.9 5.7l-1.8 13.3C43.6 50.4 39 52 30.5 52s-13.1-1.6-13.3-3.2l-3.8-29A38 38 0 0 0 30.5 23c6.8 0 13.6-1 17-3.2zM50 16.5c0-3-8.3-6.5-19.5-6.5S11 13.4 11 16.5v.5l4.2 32c.7 4.5 11 5 15.3 5s14.6-.5 15.3-5l1.7-13q2 .5 3.1.5 1.5 0 2.1-.8.5-.7.4-1.5-.2-1.7-4.7-4.2h-.1L50 17z"/></symbol>
+<symbol id="sec" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#dd344c"/>
+<path fill="#fff" fill-rule="evenodd" d="M31.2 34.6a.8.8 0 0 0 1.6 0 .8.8 0 0 0-1.6 0m-2 0A3 3 0 0 1 32 32a3 3 0 0 1 2.8 2.7 3 3 0 0 1-1.8 2.6V40h-2v-2.8a3 3 0 0 1-1.8-2.6M39 31H25v10h14v-2h-2v-2h2v-2h-2v-2h2zm-12-2h10v-4q0-1.4-1.5-2.7-1.6-1.2-3.5-1.3c-2.4 0-5 2-5 4zm12-4v4h1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H24a1 1 0 0 1-1-1V30a1 1 0 0 1 1-1h1v-4c0-3 3.5-6 7-6q2.6 0 4.7 1.8A6 6 0 0 1 39 25M15.5 44l1.6-1.2a18 18 0 0 1-3.4-9.8H16v-2h-2.3a18 18 0 0 1 3.4-9.7L15.5 20a20 20 0 0 0-3.8 11H10v2h1.7q.3 6 3.8 11m27.2 3a18 18 0 0 1-9.7 3.4V48h-2v2.4a18 18 0 0 1-9.7-3.5L20 48.5a20 20 0 0 0 11 3.9V54h2v-1.6q6-.3 11-3.9zM21.2 17a18 18 0 0 1 9.8-3.4V16h2v-2.3a18 18 0 0 1 9.7 3.4l1.2-1.6A20 20 0 0 0 33 11.7V10h-2v1.7a20 20 0 0 0-11 3.8zm31.2 14a20 20 0 0 0-3.8-10.9L47 21.3a18 18 0 0 1 3.4 9.7H48v2h2.3a18 18 0 0 1-3.4 9.8l1.6 1.2q3.5-5 3.8-11H54v-2zM45 20.4l6.2-6.1-1.4-1.5-6.2 6.2zM19 43.6l-6.2 6.2 1.4 1.4 6.2-6.1zm4.2-21.8L11.6 10.2l-1.4 1.4 11.6 11.6zm20.1 20 10.5 10.6-1.4 1.4L42 43.3z"/></symbol>
+<symbol id="iam" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#dd344c"/>
+<path fill="#fff" fill-rule="evenodd" d="M12 47h40V18H12zm42-30v31a1 1 0 0 1-1 1H11a1 1 0 0 1-1-1V17a1 1 0 0 1 1-1h42a1 1 0 0 1 1 1M35 39h12v-2H35zm10-4h4v-2h-4zm-10 0h6v-2h-6zm-12.5 2.5a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0m3 0a3 3 0 0 1-1.5 2.3V42h-2v-2.2a3 3 0 0 1-1.5-2.3 2.5 2.5 0 0 1 5 0M16 43h14v-2h-3v-2h3v-2h-3v-2h3v-2H16zm2-12h10v-5c0-1-.8-1.7-1.3-2-.9-.7-2.5-1-3.7-1-2.1 0-5 1.2-5 3zm-3.7 13.7L14 44V32a1 1 0 0 1 1-1h1v-5c0-3 3.9-5 7-5 1.6 0 3.7.5 4.9 1.3q2 1.6 2.1 3.7v5h1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H15zM47 30h2v-2h-2zm-12 0h9v-2h-9z"/></symbol>
+<symbol id="acm" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#dd344c"/>
+<path fill="#fff" fill-rule="evenodd" d="M28.7 31a1 1 0 0 1 .3.9l-.6 3.1 3-1.9a1 1 0 0 1 1.1 0l3.1 1.9-.6-3.1a1 1 0 0 1 .3-1l2.6-2.7-3.5-.5a1 1 0 0 1-.8-.6l-1.6-3-1.7 3a1 1 0 0 1-.7.6l-3.5.5zM26 36.8l1-4.8-3.7-3.8a1 1 0 0 1 .6-1.7l5-.7 2.2-4.3q.3-.5.9-.5t.9.5l2.2 4.3 5 .7a1 1 0 0 1 .6 1.7L37.1 32l.9 4.8a1 1 0 0 1-1.5 1L32 35.3 27.5 38a1 1 0 0 1-1 0 1 1 0 0 1-.5-1M12 17h40v-4H12zm42 35a1 1 0 0 1-1 1h-5v-2h4V19H12v32h29v2H11a1 1 0 0 1-1-1V12a1 1 0 0 1 1-1h42a1 1 0 0 1 1 1zm-35-5h5v-2h-5zm8 0h11v-2H27zm-8-4h5v-2h-5zm8 0h18v-2H27z"/></symbol>
+<symbol id="igw" viewBox="0 0 48 48"><rect width="48" height="48" rx="6" fill="#fff"/>
+<path fill="#8c4fff" fill-rule="evenodd" d="M33.4 35.2H32V17.5a1 1 0 0 0-.6-1c-2-.9-4.1-1.8-7.1-1.8-3.1 0-5.4 1-7.7 2.1a1 1 0 0 0-.6 1v17.4h-1.4V16.3c2.4-2 6-3 9.7-3q5.4 0 9.2 2.7zm-9.2-24c-4.4 0-8.6 1.4-11.4 3.9l-.3.7v20.4a1 1 0 0 0 1 1h3.4a1 1 0 0 0 1-1V18.4c2-1 3.8-1.7 6.3-1.7q3.3.2 5.7 1.4v18a1 1 0 0 0 1 1h3.5a1 1 0 0 0 1-1V15.6l-.3-.8a18 18 0 0 0-11-3.5M24 44a20 20 0 1 1 0-40 20 20 0 0 1 0 40m0-42a22 22 0 1 0 0 44 22 22 0 0 0 0-44"/></symbol>
+<symbol id="nat" viewBox="0 0 48 48"><rect width="48" height="48" rx="6" fill="#fff"/>
+<path fill="#8c4fff" fill-rule="evenodd" d="M13.6 36v-3l1.8 1.5zm-.3-5.8a1 1 0 0 0-1.7.8v7a1 1 0 0 0 1.7.8l4.3-3.5a1 1 0 0 0 0-1.6zm24-3.4V23l2 2zm4-2.6L37 19.8a1 1 0 0 0-1.7.7v3.4h-7.7v-9.5a1 1 0 0 0-1-1H19v2h6.7v8.5h-6.9v2h7v8.5H19v2h7.7a1 1 0 0 0 1-1v-9.5h7.7v3.4a1 1 0 0 0 1.7.7l4.3-4.4a1 1 0 0 0 0-1.4m-27.7 2.1v-2.8l1.8 1.4zm-.3-5.7a1 1 0 0 0-1.7.8v7a1 1 0 0 0 1.7.8l4.3-3.5a1 1 0 0 0 0-1.6zm.3-4.8V13l1.8 1.4zm-.3-5.7a1 1 0 0 0-1.7.8v7a1 1 0 0 0 1.7.8l4.3-3.5a1 1 0 0 0 0-1.6zM24 44a20 20 0 1 1 0-40 20 20 0 0 1 0 40m0-42a22 22 0 1 0 0 44 22 22 0 0 0 0-44"/></symbol>
+<symbol id="par" viewBox="0 0 48 48"><rect width="48" height="48" rx="6" fill="#fff"/>
+<path fill="#e7157b" fill-rule="evenodd" d="M35.6 36.8q0 .5.7.6a1 1 0 0 0 .7-.6 1 1 0 0 0-.7-.7l-.5.2zm-2 0q0-1.1.8-2a3 3 0 0 1 1.9-.7q1.1 0 1.9.8a3 3 0 0 1 .8 1.9 3 3 0 0 1-.8 1.9l-1 .5V42h-2v-2.8a3 3 0 0 1-1.6-2.4m9.5-4H29.4v11h13.7zm-10.2-2h6.7v-2.5c0-2-1.5-3.7-3.3-3.7q-1.4 0-2.4 1a4 4 0 0 0-1 2.7zm12.2 1v13a1 1 0 0 1-1 1H28.4a1 1 0 0 1-1-1v-13a1 1 0 0 1 1-1H31v-2.5a6 6 0 0 1 1.6-4q1.5-1.6 3.8-1.7c3 0 5.3 2.6 5.3 5.7v2.5h2.5q.4 0 .7.3zM14.5 31h7v-2h-7zm0-3.5h7v-2h-7zm0-3.5h7v-2h-7zm-1.6 9.4h10.2V19.7H13zm12.2-14.7v15.7a1 1 0 0 1-1 1H12a1 1 0 0 1-1-1V18.7a1 1 0 0 1 1-1h12.2a1 1 0 0 1 1 1M6 9h24l-3.5-5h-17zm-2.8 1.4a1 1 0 0 1 0-1l5-7A1 1 0 0 1 9 2h18a1 1 0 0 1 .8.4l5 7A1 1 0 0 1 32 11H4a1 1 0 0 1-.9-.6m2 29h19.8v2H4.1a1 1 0 0 1-1-1v-27a1 1 0 0 1 1-1H32a1 1 0 0 1 1 1v8.8h-2v-7.7H5z"/></symbol>
+</defs>
+<rect width="840" height="970" rx="10" fill="#12262B"/>
 
 <!-- Cabeçalho -->
 <text x="42" y="78" style="font-size:56px;font-weight:700">Marcello Eduardo</text>
@@ -32,84 +58,80 @@ circle[id]{stroke:#12262B;stroke-width:2}
 <rect x="512" y="182" width="13" height="13" rx="3" class="on"/><text x="533" y="193">em desenvolvimento</text>
 <rect x="677" y="182" width="13" height="13" rx="3" class="b" style="stroke:#A9BDBB"/><text x="697" y="193" style="fill:#A9BDBB">arquitetura alvo</text>
 
-<!-- Áreas e ligações -->
-<rect x="236" y="214" width="560" height="248" rx="10" class="z" stroke="#FF8A3D"/>
-<text x="252" y="236" style="font-size:14px;font-weight:600;fill:#FF8A3D">Amazon EKS (Kubernetes)</text>
-<rect x="44" y="592" width="752" height="84" rx="10" class="z" stroke="#6FD3B5"/>
-<path class="l" d="M129 334V370"/>
-<path class="l" d="M214 402H250"/>
-<path class="l" d="M341 330V366"/>
-<path class="l" d="M430 402C462 402 462 278 490 278"/>
-<path class="l" d="M430 402C462 402 462 344 490 344"/>
-<path class="l" d="M430 402C462 402 462 410 490 410"/>
-<path class="l" d="M642 462V490"/>
-<path class="l" d="M452 462V588"/>
-<circle id="p" r="7" class="o"/><circle id="e" r="7" class="u"/><circle id="d" r="7" class="m"/>
+<!-- Áreas -->
+<rect x="44" y="284" width="752" height="418" rx="10" class="z" stroke="#C9A6FF"/><rect x="56" y="322" width="150" height="270" rx="10" class="z" stroke="#6FD3B5"/><rect x="222" y="322" width="560" height="270" rx="10" class="z" stroke="#FF8A3D"/><rect x="56" y="616" width="726" height="74" rx="10" class="z" stroke="#6FD3B5"/><rect x="44" y="718" width="752" height="142" rx="10" class="z" stroke="#8FB8F0"/>
+<use href="#vpc" x="662" y="291" width="24" height="24"/><text x="694" y="308" class="h" style="fill:#C9A6FF">Amazon VPC</text>
+<text x="131" y="582" class="s m">subnet pública</text><text x="58" y="740" class="h" style="fill:#8FB8F0">Serviços de apoio</text>
 
-<!-- Entrada -->
-<rect x="44" y="274" width="170" height="58" rx="7" class="b"/><rect x="54" y="286" width="34" height="34" rx="5" class="y"/>
-<g transform="translate(59.8 291.8) scale(.935)" class="i"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M6.5 6.5h.01M9.5 6.5h.01"/></g>
-<text x="98" y="300" class="h">Angular</text><text x="98" y="317" class="s">loja e painel</text>
-<rect x="44" y="374" width="170" height="58" rx="7" class="b"/><rect x="54" y="386" width="34" height="34" rx="5" class="o"/>
-<g transform="translate(59.8 391.8) scale(.935)" class="i"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="12" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v9M12 12H5v4.5M12 12h7v4.5"/></g>
-<text x="98" y="400" class="h">Load Balancer</text><text x="98" y="417" class="s">entrada HTTPS</text>
-<rect x="254" y="270" width="176" height="58" rx="7" class="b"/><rect x="264" y="282" width="34" height="34" rx="5" class="u"/>
-<g transform="translate(269.8 287.8) scale(.935)" class="i"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></g>
-<text x="308" y="296" class="h">Auth Server</text><text x="308" y="313" class="s">OAuth2 e JWT</text>
-<rect x="254" y="374" width="176" height="58" rx="7" class="b"/><rect x="264" y="386" width="34" height="34" rx="5" class="o"/>
-<g transform="translate(269.8 391.8) scale(.935)" class="i"><path d="M3 12h7M10 12l5-6h6M10 12h11M10 12l5 6h6"/></g>
-<text x="308" y="400" class="h">API Gateway</text><text x="308" y="417" class="s">roteamento e BFF</text>
+<!-- Ligações -->
+<path class="l" d="M131 264V342"/>
+<path class="l" d="M131 402V414"/>
+<path class="l" d="M159 442H236"/>
+<path class="l" d="M325 506V475"/>
+<path class="l" d="M410 442C444 442 444 376 474 376"/>
+<path class="l" d="M410 442H474"/>
+<path class="l" d="M410 442C444 442 444 508 474 508"/>
+<path class="l" d="M502 594V612"/>
+<circle id="p" r="7" fill="#FF8A3D"/><circle id="e" r="7" fill="#8FB8F0"/>
 
-<!-- Microsserviços -->
-<rect x="494" y="252" width="284" height="52" rx="7" class="b"/><rect x="504" y="261" width="34" height="34" rx="5" class="y"/>
-<g transform="translate(509.8 266.8) scale(.935)" class="i"><path d="M3 4h8l10 9.5-7.5 7.5L3 11z"/><circle cx="7.5" cy="8" r="1.2"/></g>
-<text x="548" y="275" class="h">Product Catalog</text><text x="548" y="292" class="s">catálogo de produtos</text>
-<rect x="494" y="318" width="284" height="52" rx="7" class="on"/><rect x="504" y="327" width="34" height="34" rx="5" class="m"/>
-<g transform="translate(509.8 332.8) scale(.935)" class="i"><path d="M2.5 4H6l2.5 11H18l2.5-8H7"/><circle cx="9.5" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></g>
-<text x="548" y="341" class="h k">Ordering</text><text x="548" y="358" class="s" style="fill:#3A5257">pedidos e clientes com DDD</text>
-<rect x="494" y="384" width="284" height="52" rx="7" class="b"/><rect x="504" y="393" width="34" height="34" rx="5" class="y"/>
-<g transform="translate(509.8 398.8) scale(.935)" class="i"><path d="M5 3h14v18l-3.5-2-3.5 2-3.5-2L5 21z"/><path d="M8.5 8h7M8.5 12h7"/></g>
-<text x="548" y="407" class="h">Billing</text><text x="548" y="424" class="s">cobrança e pagamento</text>
+<!-- Entrada e rede -->
+<rect x="56" y="212" width="150" height="50" rx="7" class="b"/><text x="72" y="234" class="h">Angular</text><text x="72" y="251" class="s">front-end</text>
+<rect x="222" y="212" width="574" height="50" rx="7" class="b"/><text x="238" y="234" class="h">Observabilidade</text><text x="238" y="251" class="s">OpenTelemetry, Prometheus, Grafana, Loki e Tempo</text>
+<use href="#igw" x="115" y="348" width="32" height="32"/><text x="131" y="397" class="m">Internet Gateway</text>
+<use href="#elb" x="107" y="418" width="48" height="48"/><text x="131" y="483" class="h m">Load Balancer</text>
+<use href="#nat" x="115" y="508" width="32" height="32"/><text x="131" y="557" class="m">NAT Gateway</text>
 
-<!-- Eventos e observabilidade -->
-<rect x="494" y="494" width="302" height="58" rx="7" class="b"/><rect x="504" y="506" width="34" height="34" rx="5" class="u"/>
-<g transform="translate(509.8 511.8) scale(.935)" class="i"><path d="M3 6h12M3 12h18M3 18h12"/><path d="M18 9l3 3-3 3"/></g>
-<text x="548" y="520" class="h">Amazon MSK (Kafka)</text><text x="548" y="537" class="s">eventos entre os serviços</text>
-<rect x="44" y="494" width="366" height="58" rx="7" class="b"/><rect x="54" y="506" width="34" height="34" rx="5" class="y"/>
-<g transform="translate(59.8 511.8) scale(.935)" class="i"><path d="M2.5 12H7l3-8 4 16 3-8h4.5"/></g>
-<text x="98" y="520" class="h">Observabilidade</text><text x="98" y="537" class="s">OpenTelemetry, Prometheus, Loki e Tempo</text>
+<!-- Amazon EKS -->
+<use href="#eks" x="236" y="332" width="38" height="38"/><text x="284" y="348" class="h" style="fill:#FF8A3D">Amazon EKS</text><text x="284" y="365" class="s">subnets privadas</text>
+<rect x="240" y="413" width="170" height="58" rx="7" class="b"/><text x="256" y="439" class="h">API Gateway</text><text x="256" y="456" class="s">roteamento e BFF</text>
+<rect x="240" y="508" width="170" height="58" rx="7" class="b"/><text x="256" y="534" class="h">Auth Server</text><text x="256" y="551" class="s">OAuth2 e JWT</text>
+<rect x="478" y="350" width="288" height="52" rx="7" class="b"/><text x="494" y="373" class="h">Product Catalog</text><text x="494" y="390" class="s">catálogo de produtos</text>
+<rect x="478" y="416" width="288" height="52" rx="7" class="on"/><text x="494" y="439" class="h k">Ordering</text><text x="494" y="456" class="s g">pedidos e clientes com DDD</text>
+<rect x="478" y="482" width="288" height="52" rx="7" class="b"/><text x="494" y="505" class="h">Billing</text><text x="494" y="522" class="s">cobrança e pagamento</text>
+<text x="622" y="566" class="s m">EC2 node groups, HPA e Helm</text>
 
-<!-- Dados e segredos -->
-<rect x="61" y="617" width="34" height="34" rx="5" class="m"/>
-<g transform="translate(66.8 622.8) scale(.935)" class="i"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></g>
-<text x="105" y="631" class="h">RDS</text><text x="105" y="648" class="s">PostgreSQL</text>
-<rect x="209" y="617" width="34" height="34" rx="5" class="m"/>
-<g transform="translate(214.8 622.8) scale(.935)" class="i"><path d="M9 4c-3 0-1.5 6-5 8 3.5 2 2 8 5 8M15 4c3 0 1.5 6 5 8-3.5 2-2 8-5 8"/></g>
-<text x="253" y="631" class="h">MongoDB</text><text x="253" y="648" class="s">documentos</text>
-<rect x="357" y="617" width="34" height="34" rx="5" class="m"/>
-<g transform="translate(362.8 622.8) scale(.935)" class="i"><path d="M13 2.5l-8 11h6l-1 8 8-11h-6z"/></g>
-<text x="401" y="631" class="h">ElastiCache</text><text x="401" y="648" class="s">Valkey</text>
-<rect x="505" y="617" width="34" height="34" rx="5" class="m"/>
-<g transform="translate(510.8 622.8) scale(.935)" class="i"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6l2.5 13c.3 1.3 2.7 2 5.5 2s5.2-.7 5.5-2L20 6"/></g>
-<text x="549" y="631" class="h">Amazon S3</text><text x="549" y="648" class="s">arquivos</text>
-<rect x="653" y="617" width="34" height="34" rx="5" class="u"/>
-<g transform="translate(658.8 622.8) scale(.935)" class="i"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3M12 15v2"/></g>
-<text x="697" y="631" class="h">Secrets</text><text x="697" y="648" class="s">Manager</text>
+<!-- Dados e eventos -->
+<use href="#rds" x="70" y="633" width="40" height="40"/>
+<text x="120" y="650" class="h">Amazon RDS</text><text x="120" y="667" class="s">PostgreSQL</text>
+<use href="#cache" x="254" y="633" width="40" height="40"/>
+<text x="304" y="650" class="h">ElastiCache</text><text x="304" y="667" class="s">Valkey</text>
+<use href="#msk" x="438" y="633" width="40" height="40"/>
+<text x="488" y="650" class="h">Amazon MSK</text><text x="488" y="667" class="s">eventos com Kafka</text>
+<rect x="622" y="633" width="40" height="40" rx="5" class="b"/><text x="642" y="659" class="q">{ }</text>
+<text x="672" y="650" class="h">MongoDB</text><text x="672" y="667" class="s">documentos</text>
+
+<!-- Apoio -->
+<use href="#s3" x="58" y="752" width="40" height="40"/>
+<text x="108" y="769" class="h">Amazon S3</text><text x="108" y="786" class="s">arquivos e tfstate</text>
+<use href="#sec" x="242" y="752" width="40" height="40"/>
+<text x="292" y="769" class="h">Secrets Manager</text><text x="292" y="786" class="s">senhas e chaves</text>
+<use href="#par" x="426" y="752" width="40" height="40"/>
+<text x="476" y="769" class="h">Parameter Store</text><text x="476" y="786" class="s">configurações</text>
+<use href="#iam" x="610" y="752" width="40" height="40"/>
+<text x="660" y="769" class="h">AWS IAM</text><text x="660" y="786" class="s">policies e roles</text>
+<use href="#acm" x="58" y="804" width="40" height="40"/>
+<text x="108" y="821" class="h">AWS ACM</text><text x="108" y="838" class="s">certificado HTTPS</text>
+<rect x="242" y="804" width="40" height="40" rx="5" class="b"/><text x="262" y="830" class="q">IaC</text>
+<text x="292" y="821" class="h">OpenTofu</text><text x="292" y="838" class="s">infra como código</text>
+<rect x="426" y="804" width="40" height="40" rx="5" class="b"/><text x="446" y="830" class="q">CI</text>
+<text x="476" y="821" class="h">GitLab CI/CD</text><text x="476" y="838" class="s">build e deploy</text>
+<rect x="610" y="804" width="40" height="40" rx="5" class="b"/><text x="630" y="830" class="q">img</text>
+<text x="660" y="821" class="h">Docker</text><text x="660" y="838" class="s">imagens</text>
 
 <!-- Patterns -->
-<text x="44" y="718" class="h">Patterns</text>
-<rect x="123" y="700" width="49" height="28" rx="6" class="on"/><text x="134" y="718" class="k">DDD</text>
-<rect x="180" y="700" width="86" height="28" rx="6" class="on"/><text x="191" y="718" class="k">Aggregate</text>
-<rect x="274" y="700" width="100" height="28" rx="6" class="on"/><text x="285" y="718" class="k">Value Object</text>
-<rect x="382" y="700" width="70" height="28" rx="6" class="on"/><text x="393" y="718" class="k">Factory</text>
-<rect x="460" y="700" width="66" height="28" rx="6" class="on"/><text x="471" y="718" class="k">Builder</text>
-<rect x="534" y="700" width="87" height="28" rx="6" class="c"/><text x="545" y="718">Hexagonal</text>
-<rect x="629" y="700" width="115" height="28" rx="6" class="c"/><text x="640" y="718">Circuit Breaker</text>
-<rect x="44" y="738" width="53" height="28" rx="6" class="c"/><text x="55" y="756">Saga</text>
-<rect x="105" y="738" width="67" height="28" rx="6" class="c"/><text x="116" y="756">Outbox</text>
-<rect x="180" y="738" width="94" height="28" rx="6" class="c"/><text x="191" y="756">Dead Letter</text>
-<rect x="281" y="738" width="133" height="28" rx="6" class="c"/><text x="292" y="756">Service Discovery</text>
-<rect x="422" y="738" width="107" height="28" rx="6" class="c"/><text x="433" y="756">Idempotência</text>
-<rect x="537" y="738" width="100" height="28" rx="6" class="c"/><text x="548" y="756">API Gateway</text>
-<rect x="646" y="738" width="46" height="28" rx="6" class="c"/><text x="657" y="756">BFF</text>
+<text x="44" y="896" class="h">Patterns</text>
+<rect x="123" y="878" width="49" height="28" rx="6" class="on"/><text x="134" y="896" class="k">DDD</text>
+<rect x="180" y="878" width="86" height="28" rx="6" class="on"/><text x="191" y="896" class="k">Aggregate</text>
+<rect x="274" y="878" width="100" height="28" rx="6" class="on"/><text x="285" y="896" class="k">Value Object</text>
+<rect x="382" y="878" width="70" height="28" rx="6" class="on"/><text x="393" y="896" class="k">Factory</text>
+<rect x="460" y="878" width="66" height="28" rx="6" class="on"/><text x="471" y="896" class="k">Builder</text>
+<rect x="534" y="878" width="87" height="28" rx="6" class="c"/><text x="545" y="896">Hexagonal</text>
+<rect x="629" y="878" width="115" height="28" rx="6" class="c"/><text x="640" y="896">Circuit Breaker</text>
+<rect x="44" y="916" width="53" height="28" rx="6" class="c"/><text x="55" y="934">Saga</text>
+<rect x="105" y="916" width="67" height="28" rx="6" class="c"/><text x="116" y="934">Outbox</text>
+<rect x="180" y="916" width="94" height="28" rx="6" class="c"/><text x="191" y="934">Dead Letter</text>
+<rect x="281" y="916" width="133" height="28" rx="6" class="c"/><text x="292" y="934">Service Discovery</text>
+<rect x="422" y="916" width="107" height="28" rx="6" class="c"/><text x="433" y="934">Idempotência</text>
+<rect x="537" y="916" width="100" height="28" rx="6" class="c"/><text x="548" y="934">API Gateway</text>
+<rect x="646" y="916" width="46" height="28" rx="6" class="c"/><text x="657" y="934">BFF</text>
 </svg>
