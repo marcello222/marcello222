@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Marcello Eduardo, Desenvolvedor Full Stack Java e Angular. Arquitetura alvo do AlgaShop na AWS: o Angular entra pelo Load Balancer em uma VPC e chega ao API Gateway e aos microsserviços Product Catalog, Ordering e Billing no Amazon EKS, com RDS, ElastiCache, MSK, MongoDB, S3, Secrets Manager, Parameter Store, IAM e ACM. O serviço Ordering está em desenvolvimento; o restante é o alvo.">
+<img src="assets/hero.svg" width="100%" alt="Marcello Eduardo, Desenvolvedor Full Stack Java e Angular. Arquitetura alvo do AlgaShop na AWS: o Angular entra pelo Load Balancer em uma VPC e chega ao API Gateway e aos microsserviços Product Catalog, Ordering, Billing e Insights no Amazon EKS, com RDS, ElastiCache, MSK, MongoDB, S3, Secrets Manager, Parameter Store, IAM e ACM. O serviço Ordering está em desenvolvimento; o restante é o alvo.">
 
 Sou desenvolvedor full stack Java, com foco em back-end e cerca de 5 anos de experiência em microsserviços, APIs REST, nuvem e Angular. Hoje estou no **BTG Pactual**, na plataforma da corretora de seguros, onde cuido da estabilidade e da evolução de sistemas críticos em produção.
 
