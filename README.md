@@ -18,6 +18,14 @@ E-commerce em microsserviços que estou construindo com a formação da AlgaWork
 
 [**Ver o código do AlgaShop**](https://github.com/marcello222/ms-algashop-meta)
 
+## Projetos da Pós UNIPDS
+
+Projetos práticos da pós-graduação em Engenharia de Software com Java + IA, em andamento.
+
+| Projeto | O que mostra | Stack |
+|---|---|---|
+| **[Zenón Bank: Fraud Detector](https://github.com/marcello222/modulo1-projeto-zenon-bank)** (módulo 1, em andamento) | Back-end de uma fintech fictícia para detectar fraudes em milhões de transações. Hoje tem a configuração inicial do projeto. | Java 25, Maven |
+
 ## Projetos da Pós Tech FIAP
 
 Trabalhos feitos em grupo, um por fase da pós-graduação.
