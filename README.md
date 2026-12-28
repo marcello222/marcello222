@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Marcello Eduardo, Desenvolvedor Full Stack Java e Angular. Animação: a tela Angular chama o API Gateway, que distribui os pedidos para os microsserviços de clientes, catálogo e pedidos.">
+<img src="assets/hero.svg" width="100%" alt="Marcello Eduardo, Desenvolvedor Full Stack Java e Angular. Arquitetura alvo do AlgaShop na AWS: o front-end Angular passa pelo Load Balancer e pelo API Gateway com BFF até os microsserviços Product Catalog, Ordering e Billing no Amazon EKS, que trocam eventos pelo Amazon MSK e usam RDS PostgreSQL, MongoDB, ElastiCache, S3 e Secrets Manager. O serviço Ordering está em desenvolvimento; o restante é o alvo.">
 
 Sou desenvolvedor full stack Java, com foco em back-end e cerca de 5 anos de experiência em microsserviços, APIs REST, nuvem e Angular. Hoje estou no **BTG Pactual**, na plataforma da corretora de seguros, onde cuido da estabilidade e da evolução de sistemas críticos em produção.
 
@@ -7,14 +7,26 @@ Sou desenvolvedor full stack Java, com foco em back-end e cerca de 5 anos de exp
 
 ## Projeto em destaque: AlgaShop
 
-E-commerce em microsserviços que estou construindo com a formação da AlgaWorks. O primeiro serviço é o de pedidos, modelado com Domain-Driven Design.
+E-commerce em microsserviços que estou construindo na Formação Especialista Microsserviços da AlgaWorks. O desenho acima mostra a arquitetura alvo na AWS. O que já tem código é o **Ordering**, o serviço de pedidos e clientes, modelado com Domain-Driven Design.
+
+**Já no código**
 
 - **Domínio rico:** `Order` é a raiz do agregado, e valores como `Money`, `Quantity` e `Email` são value objects.
+- **Criação segura:** factories como `Order.draft()` e builders montam os objetos.
 - **Regras protegidas:** cada mudança de status do pedido passa por validação e tem exceções próprias.
 - **Testes:** as regras de pedido e de cliente têm testes unitários.
-- **Próximos passos:** persistência, novos microsserviços e deploy na AWS.
 
-**Stack:** Java 21, Spring Boot 3, Gradle, JUnit
+**Arquitetura alvo**
+
+| Camada | Tecnologias | Patterns |
+|---|---|---|
+| Entrada | Load Balancer, Spring Cloud Gateway, OAuth2 | API Gateway, BFF, Service Discovery |
+| Serviços | Amazon EKS, Spring Boot | Arquitetura Hexagonal, Circuit Breaker |
+| Eventos | Amazon MSK (Kafka) | Saga, Outbox, Idempotência, Dead Letter |
+| Dados | RDS PostgreSQL, MongoDB, ElastiCache, S3 | |
+| Observabilidade | OpenTelemetry, Prometheus, Loki, Tempo | |
+
+**Stack atual:** Java 21, Spring Boot 3, Gradle, JUnit
 
 [**Ver o código do AlgaShop**](https://github.com/marcello222/ms-algashop-meta)
 
