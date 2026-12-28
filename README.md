@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Marcello Eduardo, Desenvolvedor Full Stack Java e Angular. Arquitetura alvo do AlgaShop na AWS: o Angular entra pelo Load Balancer em uma VPC e chega ao API Gateway e aos microsserviços Product Catalog, Ordering, Billing e Insights no Amazon EKS, com RDS, ElastiCache, MSK, MongoDB, S3, Secrets Manager, Parameter Store, IAM e ACM. O serviço Ordering está em desenvolvimento; o restante é o alvo.">
+<img src="assets/hero.svg" width="100%" alt="Marcello Eduardo, Desenvolvedor Full Stack Java e Angular. Arquitetura alvo do AlgaShop na AWS: os apps E-commerce e Admin entram pelo Load Balancer e pelos BFFs até os microsserviços Auth Server, Ordering, Product Catalog, Billing, Billing Scheduler, Notifications e Insights no Amazon EKS, com dados em RDS, MongoDB, ElastiCache e S3 e eventos no Amazon MSK. O serviço Ordering está em desenvolvimento; o restante é o alvo.">
 
 Sou desenvolvedor full stack Java, com foco em back-end e cerca de 5 anos de experiência em microsserviços, APIs REST, nuvem e Angular. Hoje estou no **BTG Pactual**, na plataforma da corretora de seguros, onde cuido da estabilidade e da evolução de sistemas críticos em produção.
 
@@ -20,9 +20,10 @@ E-commerce em microsserviços que estou construindo na Formação Especialista M
 
 | Camada | Tecnologias | Patterns |
 |---|---|---|
-| Entrada | Angular, Load Balancer, Spring Cloud Gateway, OAuth2 | API Gateway, BFF, Service Discovery |
+| Entrada | E-commerce Web App, Admin Web App (Angular), Load Balancer, Spring Cloud Gateway, OAuth2 | API Gateway, BFF, Service Discovery |
 | Rede | Amazon VPC, subnets públicas e privadas, Internet Gateway, NAT Gateway | |
-| Serviços | Amazon EKS com node groups EC2, HPA e Helm, Spring Boot | Arquitetura Hexagonal, Circuit Breaker |
+| Microsserviços | Ordering, Product Catalog, Billing, Billing Scheduler, Notifications, Insights, Auth Server | Bancos separados por contexto |
+| Execução | Amazon EKS com node groups EC2, HPA e Helm, Spring Boot | Arquitetura Hexagonal, Circuit Breaker |
 | Eventos | Amazon MSK (Kafka), Debezium | Saga, Outbox, Idempotência, Dead Letter |
 | Dados | Amazon RDS (PostgreSQL), MongoDB, ElastiCache (Valkey), Amazon S3 | |
 | Segurança e configuração | AWS IAM, AWS ACM, Secrets Manager, Parameter Store | |
