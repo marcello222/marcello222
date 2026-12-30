@@ -20,11 +20,11 @@ E-commerce em microsserviços que estou construindo na Formação Especialista M
 
 | Camada | Tecnologias | Patterns |
 |---|---|---|
-| Entrada | E-commerce Web App, Admin Web App (Angular), Load Balancer, Spring Cloud Gateway, OAuth2 | API Gateway, BFF, Service Discovery |
+| Entrada | E-commerce Web App, Admin Web App (Angular), Load Balancer, Spring Cloud Gateway, OAuth2 | API Gateway, BFF, API Composition, Service Discovery, Load Balancing |
 | Rede | Amazon VPC, subnets públicas e privadas, Internet Gateway, NAT Gateway | |
-| Microsserviços | Ordering, Product Catalog, Billing, Billing Scheduler, Notifications, Insights, Auth Server | Bancos separados por contexto |
-| Execução | Amazon EKS com node groups EC2, HPA e Helm, Spring Boot | Arquitetura Hexagonal, Circuit Breaker |
-| Eventos | Amazon MSK (Kafka), Debezium | Saga, Outbox, Idempotência, Dead Letter |
+| Microsserviços | Ordering, Product Catalog, Billing, Billing Scheduler, Notifications, Insights, Auth Server | Bounded Context, Aggregate, Domain Event, bancos separados por contexto |
+| Execução | Amazon EKS com node groups EC2, HPA e Helm, Spring Boot | Arquitetura Hexagonal, Circuit Breaker, Retry, Timeout, Health Check |
+| Eventos | Amazon MSK (Kafka), Debezium | Saga, Transactional Outbox, Event Notification, CDC, Idempotência, Dead Letter |
 | Dados | Amazon RDS (PostgreSQL), Amazon DocumentDB (API do MongoDB), ElastiCache (Valkey), Amazon S3 | |
 | Segurança e configuração | AWS IAM, AWS ACM, Secrets Manager, Parameter Store | |
 | Infraestrutura e entrega | OpenTofu, Docker, GitLab CI/CD | |
