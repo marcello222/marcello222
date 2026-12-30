@@ -13,12 +13,13 @@ text{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#F4EFE
 .l{fill:none;stroke:#A9BDBB;stroke-width:2;marker-end:url(#a)}
 circle[id]{stroke:#12262B;stroke-width:2}
 .d{font-size:12.5px;font-weight:600}.t{font-size:11.5px;fill:#A9BDBB}
+.x{fill:none;stroke:#F2C94C;stroke-width:2}
 .v{fill:none;stroke:#8FB8F0;stroke-width:2;stroke-dasharray:6 5;animation:f 1s linear infinite}
 #p{offset-path:path("M360 258V331H132V482H216H236");animation:a 9s linear infinite both}
 #q{offset-path:path("M424 482H470");animation:b 9s linear infinite both}
-#g{offset-path:path("M424 466H452V447H702");animation:b 9s linear infinite both}
+#g{offset-path:path("M424 466H452V447H680V331H538V240H814V447H800");animation:b 9s linear infinite both}
 #e{offset-path:path("M424 498H449V907H460");animation:c 9s linear infinite both}
-#n{offset-path:path("M424 772H454V797H702");animation:d 9s linear infinite both}
+#n{offset-path:path("M424 772H454V797H680V331H538V240H814V797H800");animation:d 9s linear infinite both}
 @keyframes f{to{stroke-dashoffset:-11}}
 @keyframes a{0%{offset-distance:0;opacity:0}3%,36%{opacity:1}36%{offset-distance:100%}38%,100%{offset-distance:100%;opacity:0}}
 @keyframes b{0%,38%{offset-distance:0;opacity:0}40%,54%{opacity:1}54%{offset-distance:100%}57%,100%{offset-distance:100%;opacity:0}}
@@ -29,6 +30,7 @@ circle[id]{stroke:#12262B;stroke-width:2}
 <defs>
 <marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#A9BDBB"/></marker>
 <marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#8FB8F0"/></marker>
+<marker id="c" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#F2C94C"/></marker>
 <symbol id="vpc" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#8c4fff"/>
 <path fill="#fff" fill-rule="evenodd" d="m48 34-3.5-1.5V47c3.4-.8 3.5-4.7 3.5-5zm-5.5 13V32.4L39 34v8c0 .5.2 4.3 3.5 5m.6-17h.8l5.5 2.4a1 1 0 0 1 .6 1V42c0 2.4-1.4 7-6.6 7-5 0-6.4-4.6-6.4-7v-8.7q0-.6.6-1zm8.9.8L43.5 27 35 30.7V41s0 5 2.8 7.9a8 8 0 0 0 5.6 2.1c8.4 0 8.6-9.6 8.6-10zm2-.7v11c0 4-2.3 12-10.6 12q-4.4 0-7-2.8c-3.5-3.5-3.4-9-3.4-9.3V30a1 1 0 0 1 .6-1l9.5-4h.8l9.5 4.2a1 1 0 0 1 .6 1M19 38h11v2H19a9 9 0 0 1-9-8v-.6a8 8 0 0 1 6-8.1l-.1-.7c0-4.6 2.8-8.9 6.7-10.5 5-2 10.6-1.2 14.1 2.2q1.5 1.5 2.6 4a5 5 0 0 1 3.2-1.3c2.7 0 5.8 2.3 6.4 6q3.4.5 5 3.6l-1.8.9A5 5 0 0 0 48 25a1 1 0 0 1-1-1c-.2-3.2-2.7-5-4.5-5q-1.6 0-2.7 1.6a1 1 0 0 1-1.7-.3q-1.2-3-2.8-4.6c-2.9-2.8-7.7-3.5-12-1.8-3.5 1.5-5.4 5.5-5.4 8.7V24a1 1 0 0 1-.7 1c-2 .6-5.2 2-5.2 6.5v.4c.2 3.5 3.3 6.2 7 6.2"/></symbol>
 <symbol id="eks" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#ed7100"/>
@@ -55,6 +57,9 @@ circle[id]{stroke:#12262B;stroke-width:2}
 <path fill="#8c4fff" fill-rule="evenodd" d="M13.6 36v-3l1.8 1.5zm-.3-5.8a1 1 0 0 0-1.7.8v7a1 1 0 0 0 1.7.8l4.3-3.5a1 1 0 0 0 0-1.6zm24-3.4V23l2 2zm4-2.6L37 19.8a1 1 0 0 0-1.7.7v3.4h-7.7v-9.5a1 1 0 0 0-1-1H19v2h6.7v8.5h-6.9v2h7v8.5H19v2h7.7a1 1 0 0 0 1-1v-9.5h7.7v3.4a1 1 0 0 0 1.7.7l4.3-4.4a1 1 0 0 0 0-1.4m-27.7 2.1v-2.8l1.8 1.4zm-.3-5.7a1 1 0 0 0-1.7.8v7a1 1 0 0 0 1.7.8l4.3-3.5a1 1 0 0 0 0-1.6zm.3-4.8V13l1.8 1.4zm-.3-5.7a1 1 0 0 0-1.7.8v7a1 1 0 0 0 1.7.8l4.3-3.5a1 1 0 0 0 0-1.6zM24 44a20 20 0 1 1 0-40 20 20 0 0 1 0 40m0-42a22 22 0 1 0 0 44 22 22 0 0 0 0-44"/></symbol>
 <symbol id="par" viewBox="0 0 48 48"><rect width="48" height="48" rx="6" fill="#fff"/>
 <path fill="#e7157b" fill-rule="evenodd" d="M35.6 36.8q0 .5.7.6a1 1 0 0 0 .7-.6 1 1 0 0 0-.7-.7l-.5.2zm-2 0q0-1.1.8-2a3 3 0 0 1 1.9-.7q1.1 0 1.9.8a3 3 0 0 1 .8 1.9 3 3 0 0 1-.8 1.9l-1 .5V42h-2v-2.8a3 3 0 0 1-1.6-2.4m9.5-4H29.4v11h13.7zm-10.2-2h6.7v-2.5c0-2-1.5-3.7-3.3-3.7q-1.4 0-2.4 1a4 4 0 0 0-1 2.7zm12.2 1v13a1 1 0 0 1-1 1H28.4a1 1 0 0 1-1-1v-13a1 1 0 0 1 1-1H31v-2.5a6 6 0 0 1 1.6-4q1.5-1.6 3.8-1.7c3 0 5.3 2.6 5.3 5.7v2.5h2.5q.4 0 .7.3zM14.5 31h7v-2h-7zm0-3.5h7v-2h-7zm0-3.5h7v-2h-7zm-1.6 9.4h10.2V19.7H13zm12.2-14.7v15.7a1 1 0 0 1-1 1H12a1 1 0 0 1-1-1V18.7a1 1 0 0 1 1-1h12.2a1 1 0 0 1 1 1M6 9h24l-3.5-5h-17zm-2.8 1.4a1 1 0 0 1 0-1l5-7A1 1 0 0 1 9 2h18a1 1 0 0 1 .8.4l5 7A1 1 0 0 1 32 11H4a1 1 0 0 1-.9-.6m2 29h19.8v2H4.1a1 1 0 0 1-1-1v-27a1 1 0 0 1 1-1H32a1 1 0 0 1 1 1v8.8h-2v-7.7H5z"/></symbol>
+<symbol id="doc" viewBox="0 0 40 40"><rect width="40" height="40" rx="5" fill="#fff"/>
+<path fill="#c925d1" fill-rule="evenodd" d="M0 0h40v40H0z"/>
+<path fill="#fff" fill-rule="evenodd" d="M17 7c5.3 0 9 1.6 9 3s-3.7 3-9 3-9-1.6-9-3 3.7-3 9-3m-.4 26c-5 0-8.6-1.6-8.6-3v-4.5c1.7 1.5 5.4 2.3 9 2.3q1.5 0 2.7-.2v-1l-2.6.2C12 26.8 8 25 8 23.8v-5.3c1.7 1.5 5.4 2.3 9 2.3q1.5 0 2.7-.2v-1l-2.6.2c-5.1 0-9.1-1.6-9.1-3v-5c1.7 1.4 5.4 2.2 9 2.2s7.3-.8 9-2.2V14h1v-4c0-2.6-5.2-4-10-4S7 7.4 7 10v20c0 2.3 4.1 4 9.6 4 3.7 0 7-.8 8.6-2.1l-.6-.8a14 14 0 0 1-8 1.9m13.7-12q.4 0 .6.3.4.8.3 1.1c0 1 .5 1.1.6 1.1l.3.5-.3.5s-.6.2-.6 1.2q0 1-1 1.2h-.7v-1h.6v-.2q0-1.2.6-1.7-.5-.4-.5-1.7V22h-.7v-1zm-2.4 0h.6v1H28v.2q0 1.2-.6 1.7.5.4.6 1.7v.3h.5v1h-.6l-.7-.3q-.3-.8-.2-1.1c0-1-.6-1.1-.6-1.2l-.4-.5.4-.4s.6-.2.6-1.2q0-1 .9-1.3m3.1-2v-2h.2l1.8 2zm2 10h-8V17h5v2.6l.5.4H33zm-1.2-12.8-.4-.1h-6.9l-.5.5v13l.5.4h9l.5-.5V18.6l-.1-.3z"/></symbol>
 </defs>
 <rect width="840" height="1210" rx="10" fill="#12262B"/>
 
@@ -70,48 +75,51 @@ circle[id]{stroke:#12262B;stroke-width:2}
 <!-- Áreas -->
 <rect x="44" y="272" width="642" height="672" rx="10" class="z" stroke="#C9A6FF"/><rect x="56" y="302" width="618" height="58" rx="10" class="z" stroke="#6FD3B5"/><rect x="56" y="376" width="382" height="496" rx="10" class="z" stroke="#FF8A3D"/><rect x="460" y="376" width="214" height="496" rx="10" class="z" stroke="#6FD3B5"/><rect x="44" y="960" width="752" height="142" rx="10" class="z" stroke="#8FB8F0"/>
 <use href="#vpc" x="568" y="277" width="20" height="20"/><text x="594" y="292" class="h" style="fill:#C9A6FF;font-size:14px">Amazon VPC</text><text x="64" y="295" class="t">subnet pública</text>
-<text x="749" y="366" class="h m" style="font-size:13px;fill:#A9BDBB">Externos</text>
+<text x="749" y="366" class="h m" style="font-size:13px;fill:#A9BDBB">Fora da VPC</text>
 
 <!-- Chamadas -->
 <path class="l" d="M360 258V308"/>
 <path class="l" d="M340 331H270"/>
 <path class="l" d="M132 352V452"/>
-<path class="l" d="M538 306V264"/>
 <path class="l" d="M426 412H466"/>
 <path class="l" d="M216 412H232"/>
 <path class="l" d="M216 482H232"/>
 <path class="l" d="M216 552H232"/>
 <path class="l" d="M216 622H232"/>
-<path class="l" d="M202 692H232"/>
+<path class="l" d="M138 578V664"/>
 <path class="l" d="M254 508V524"/>
 <path class="l" d="M426 482H466"/>
 <path class="l" d="M426 552H466"/>
 <path class="l" d="M426 622H466"/>
 <path class="l" d="M426 762H466"/>
 <path class="l" d="M426 832H466"/>
-<path class="l" d="M426 466H452V447H698"/>
 <path class="l" d="M594 447V453"/>
 <path class="l" d="M426 536H452V517H594V513"/>
-<path class="l" d="M426 562H454V588H594V584"/>
-<path class="l" d="M426 632H454V657H698"/>
-<path class="l" d="M426 692H698"/>
-<path class="l" d="M492 692V654"/>
-<path class="l" d="M426 772H454V797H698"/>
+<path class="l" d="M426 562H454V588H722"/>
+<path class="l" d="M426 692H492V654"/>
 <path class="l" d="M247 874V884"/>
 <path class="l" d="M420 946V956"/>
 <path class="l" style="marker-end:none" d="M170 258V280H360"/>
 <path class="l" style="marker-end:none" d="M200 482H216"/>
 <path class="l" style="marker-end:none" d="M200 552H216"/>
-<path class="l" style="marker-end:none" d="M216 412V692"/>
+<path class="l" style="marker-end:none" d="M216 412V622"/>
+<path class="l" style="marker-end:none" d="M426 466H452V447H680"/>
 <path class="l" d="M132 420H66V552H72"/>
 
-<!-- Eventos -->
+<!-- Saída para sistemas externos pelo NAT Gateway -->
+<path class="x" d="M452 447H680"/>
+<path class="x" d="M426 632H454V657H680"/>
+<path class="x" d="M492 692H680"/>
+<path class="x" d="M426 772H454V797H680V430"/>
+<path class="x" marker-end="url(#c)" d="M680 797V331H650"/>
+<path class="x" marker-end="url(#c)" d="M538 306V240H814V797H800"/><path class="x" marker-end="url(#c)" d="M814 447H800"/><path class="x" marker-end="url(#c)" d="M814 675H800"/>
+
+<!-- Eventos: quem publica e quem consome -->
 <path class="v" d="M449 498V907H458" marker-end="url(#b)"/>
-<path class="v" d="M426 498H449"/>
 <path class="v" d="M426 568H449"/>
-<path class="v" d="M426 638H449"/>
-<path class="v" d="M426 708H449"/>
-<path class="v" d="M426 778H449"/>
+<path class="v" d="M449 498H430" marker-end="url(#b)"/>
+<path class="v" d="M449 638H430" marker-end="url(#b)"/>
+<path class="v" d="M449 778H430" marker-end="url(#b)"/>
 <path class="v" d="M492 882V862" marker-end="url(#b)"/>
 <circle id="p" r="6" fill="#FF8A3D"/><circle id="q" r="6" fill="#FF8A3D"/><circle id="g" r="6" fill="#6FD3B5"/><circle id="e" r="6" fill="#8FB8F0"/><circle id="n" r="6" fill="#8FB8F0"/>
 
@@ -122,6 +130,9 @@ circle[id]{stroke:#12262B;stroke-width:2}
 <rect x="76" y="458" width="124" height="48" rx="7" class="b"/><text x="92" y="479" class="h">BFF Loja</text><text x="92" y="496" class="s">API Gateway</text>
 <rect x="76" y="528" width="124" height="48" rx="7" class="b"/><text x="92" y="549" class="h">BFF Admin</text><text x="92" y="566" class="s">API Gateway</text>
 <rect x="76" y="668" width="124" height="48" rx="7" class="b"/><text x="92" y="689" class="h">Registry</text><text x="92" y="706" class="s">Eureka</text>
+<path class="l" style="marker-end:none" d="M72 734H100"/><text x="108" y="738" class="t">chamada</text>
+<path class="v" style="marker-end:none" d="M72 754H100"/><text x="108" y="758" class="t">evento</text>
+<path class="x" style="marker-end:none" d="M72 774H100"/><text x="108" y="778" class="t">saída por NAT</text>
 <use href="#eks" x="68" y="816" width="38" height="38"/><text x="114" y="832" class="h" style="fill:#FF8A3D">Amazon EKS</text><text x="114" y="848" class="s">subnets privadas</text>
 
 <!-- Microsserviços -->
@@ -149,15 +160,16 @@ circle[id]{stroke:#12262B;stroke-width:2}
 <path d="M470 813v38c0 4 10 7 22 7s22-3 22-7v-38" fill="#1B363C" stroke="#E58BEA" stroke-width="1.5"/><ellipse cx="492" cy="813" rx="22" ry="7" fill="#24464D" stroke="#E58BEA" stroke-width="1.5"/>
 <use href="#rds" x="480" y="824" width="24" height="24"/>
 <text x="520" y="833" class="d">RDS</text><text x="520" y="847" class="t">relatórios</text>
-<path d="M470 533v38c0 4 10 7 22 7s22-3 22-7v-38" fill="#1B363C" stroke="#6FD3B5" stroke-width="1.5"/><ellipse cx="492" cy="533" rx="22" ry="7" fill="#24464D" stroke="#6FD3B5" stroke-width="1.5"/>
-<text x="492" y="562" class="q">{ }</text>
-<text x="520" y="553" class="d">Mongo</text><text x="520" y="567" class="t">produtos</text>
+<path d="M470 533v38c0 4 10 7 22 7s22-3 22-7v-38" fill="#1B363C" stroke="#8FA8F0" stroke-width="1.5"/><ellipse cx="492" cy="533" rx="22" ry="7" fill="#24464D" stroke="#8FA8F0" stroke-width="1.5"/>
+<use href="#doc" x="480" y="544" width="24" height="24"/>
+<text x="520" y="553" class="d">DocumentDB</text><text x="520" y="567" class="t">API do MongoDB</text>
 <path d="M572 463v38c0 4 10 7 22 7s22-3 22-7v-38" fill="#1B363C" stroke="#E58BEA" stroke-width="1.5"/><ellipse cx="594" cy="463" rx="22" ry="7" fill="#24464D" stroke="#E58BEA" stroke-width="1.5"/>
 <use href="#cache" x="582" y="474" width="24" height="24"/>
 <text x="622" y="483" class="d">Cache</text><text x="622" y="497" class="t">Valkey</text>
-<path d="M572 533v38c0 4 10 7 22 7s22-3 22-7v-38" fill="#1B363C" stroke="#A5CC4B" stroke-width="1.5"/><ellipse cx="594" cy="533" rx="22" ry="7" fill="#24464D" stroke="#A5CC4B" stroke-width="1.5"/>
-<use href="#s3" x="582" y="544" width="24" height="24"/>
-<text x="622" y="553" class="d">S3</text><text x="622" y="567" class="t">imagens</text>
+<path d="M727 545v38c0 4 10 7 22 7s22-3 22-7v-38" fill="#1B363C" stroke="#A5CC4B" stroke-width="1.5"/><ellipse cx="749" cy="545" rx="22" ry="7" fill="#24464D" stroke="#A5CC4B" stroke-width="1.5"/>
+<use href="#s3" x="737" y="556" width="24" height="24"/>
+<text x="777" y="565" class="d"></text><text x="777" y="579" class="t"></text>
+<text x="749" y="611" class="d m">Amazon S3</text><text x="749" y="626" class="t m">imagens</text>
 <rect x="460" y="884" width="214" height="48" rx="7" class="b"/><use href="#msk" x="468" y="890" width="36" height="36"/><text x="512" y="905" class="h">Amazon MSK</text><text x="512" y="922" class="s">Kafka e Kafka Connect</text>
 <rect x="56" y="884" width="382" height="48" rx="7" class="b"/><text x="72" y="905" class="h">Observabilidade</text><text x="72" y="922" class="s">OpenTelemetry, Prometheus, Grafana, Loki e Tempo</text>
 

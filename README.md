@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Marcello Eduardo, Desenvolvedor Full Stack Java e Angular. Arquitetura alvo do AlgaShop na AWS: os apps E-commerce e Admin entram pelo Load Balancer e pelos BFFs até os microsserviços Auth Server, Ordering, Product Catalog, Billing, Billing Scheduler, Notifications e Insights no Amazon EKS, com dados em RDS, MongoDB, ElastiCache e S3 e eventos no Amazon MSK. O serviço Ordering está em desenvolvimento; o restante é o alvo.">
+<img src="assets/hero.svg" width="100%" alt="Marcello Eduardo, Desenvolvedor Full Stack Java e Angular. Arquitetura alvo do AlgaShop na AWS: os apps E-commerce e Admin entram pelo Load Balancer e pelos BFFs até os microsserviços Auth Server, Ordering, Product Catalog, Billing, Billing Scheduler, Notifications e Insights no Amazon EKS, com dados em RDS, DocumentDB, ElastiCache e S3 e eventos no Amazon MSK. O serviço Ordering está em desenvolvimento; o restante é o alvo.">
 
 Sou desenvolvedor full stack Java, com foco em back-end e cerca de 5 anos de experiência em microsserviços, APIs REST, nuvem e Angular. Hoje estou no **BTG Pactual**, na plataforma da corretora de seguros, onde cuido da estabilidade e da evolução de sistemas críticos em produção.
 
@@ -25,7 +25,7 @@ E-commerce em microsserviços que estou construindo na Formação Especialista M
 | Microsserviços | Ordering, Product Catalog, Billing, Billing Scheduler, Notifications, Insights, Auth Server | Bancos separados por contexto |
 | Execução | Amazon EKS com node groups EC2, HPA e Helm, Spring Boot | Arquitetura Hexagonal, Circuit Breaker |
 | Eventos | Amazon MSK (Kafka), Debezium | Saga, Outbox, Idempotência, Dead Letter |
-| Dados | Amazon RDS (PostgreSQL), MongoDB, ElastiCache (Valkey), Amazon S3 | |
+| Dados | Amazon RDS (PostgreSQL), Amazon DocumentDB (API do MongoDB), ElastiCache (Valkey), Amazon S3 | |
 | Segurança e configuração | AWS IAM, AWS ACM, Secrets Manager, Parameter Store | |
 | Infraestrutura e entrega | OpenTofu, Docker, GitLab CI/CD | |
 | Observabilidade | OpenTelemetry, Prometheus, Grafana, Loki, Tempo | |
