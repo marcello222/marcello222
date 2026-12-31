@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Marcello Eduardo, Desenvolvedor Full Stack Java e Angular. Arquitetura alvo do AlgaShop na AWS: os apps E-commerce e Admin entram pelo Load Balancer e pelos BFFs até os microsserviços Auth Server, Ordering, Product Catalog, Billing, Notifications e Insights no Amazon EKS, com dados em RDS, DocumentDB, ElastiCache e S3. Os eventos passam por SNS e SQS, e Step Functions, Lambda e EventBridge cuidam da saga e das cobranças agendadas. O serviço Ordering está em desenvolvimento; o restante é o alvo.">
+<img src="assets/hero.svg" width="100%" alt="Marcello Eduardo, Desenvolvedor Full Stack Java e Angular. Arquitetura alvo do AlgaShop na AWS: os apps E-commerce e Admin entram pelo Load Balancer e pelos BFFs até os microsserviços Auth Server, Ordering, Product Catalog, Billing, Notifications e Insights no Amazon EKS, com dados em RDS, DocumentDB, ElastiCache e S3. Os eventos passam por SNS e SQS, e Step Functions, Lambda e EventBridge cuidam da saga e das cobranças agendadas. OpenTelemetry, CloudWatch, X-Ray e Managed Grafana fazem a observabilidade. O serviço Ordering está em desenvolvimento; o restante é o alvo.">
 
 Sou desenvolvedor full stack Java, com foco em back-end e cerca de 5 anos de experiência em microsserviços, APIs REST, nuvem e Angular. Hoje estou no **BTG Pactual**, na plataforma da corretora de seguros, onde cuido da estabilidade e da evolução de sistemas críticos em produção.
 
@@ -31,7 +31,7 @@ O desenho acima é a arquitetura alvo: primeiro concluo a versão do curso, com 
 | Dados | Amazon RDS (PostgreSQL), Amazon DocumentDB (API do MongoDB), ElastiCache (Valkey), Amazon S3 | |
 | Segurança e configuração | AWS IAM, AWS ACM, Secrets Manager, Parameter Store | |
 | Infraestrutura e entrega | AWS CloudFormation, Docker, GitLab CI/CD | |
-| Observabilidade | Amazon CloudWatch | |
+| Observabilidade | OpenTelemetry, Amazon CloudWatch, AWS X-Ray, Amazon Managed Grafana | Logs centralizados, Tracing distribuído, Métricas e alertas, Correlation ID |
 
 **Stack atual:** Java 21, Spring Boot 3, Gradle, JUnit
 
