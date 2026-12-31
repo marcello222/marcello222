@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Marcello Eduardo, Desenvolvedor Full Stack Java e Angular. Arquitetura alvo do AlgaShop na AWS: os apps E-commerce e Admin entram pelo Load Balancer e pelos BFFs até os microsserviços Auth Server, Ordering, Product Catalog, Billing, Billing Scheduler, Notifications e Insights no Amazon EKS, com dados em RDS, DocumentDB, ElastiCache e S3 e eventos no Amazon MSK. O serviço Ordering está em desenvolvimento; o restante é o alvo.">
+<img src="assets/hero.svg" width="100%" alt="Marcello Eduardo, Desenvolvedor Full Stack Java e Angular. Arquitetura alvo do AlgaShop na AWS: os apps E-commerce e Admin entram pelo Load Balancer e pelos BFFs até os microsserviços Auth Server, Ordering, Product Catalog, Billing, Notifications e Insights no Amazon EKS, com dados em RDS, DocumentDB, ElastiCache e S3. Os eventos passam por SNS e SQS, e Step Functions, Lambda e EventBridge cuidam da saga e das cobranças agendadas. O serviço Ordering está em desenvolvimento; o restante é o alvo.">
 
 Sou desenvolvedor full stack Java, com foco em back-end e cerca de 5 anos de experiência em microsserviços, APIs REST, nuvem e Angular. Hoje estou no **BTG Pactual**, na plataforma da corretora de seguros, onde cuido da estabilidade e da evolução de sistemas críticos em produção.
 
@@ -7,7 +7,9 @@ Sou desenvolvedor full stack Java, com foco em back-end e cerca de 5 anos de exp
 
 ## Projeto em destaque: AlgaShop
 
-E-commerce em microsserviços que estou construindo na Formação Especialista Microsserviços da AlgaWorks. O desenho acima mostra a arquitetura alvo na AWS. O que já tem código é o **Ordering**, o serviço de pedidos e clientes, modelado com Domain-Driven Design.
+E-commerce em microsserviços que estou construindo na Formação Especialista Microsserviços da AlgaWorks. O que já tem código é o **Ordering**, o serviço de pedidos e clientes, modelado com Domain-Driven Design.
+
+O desenho acima é a arquitetura alvo: primeiro concluo a versão do curso, com Kafka, e depois evoluo para os serviços nativos da AWS, um desafio que defini para mim. As duas versões estão no [repositório do projeto](https://github.com/marcello222/ms-algashop-meta#arquitetura-alvo-na-aws).
 
 **Já no código**
 
@@ -22,13 +24,14 @@ E-commerce em microsserviços que estou construindo na Formação Especialista M
 |---|---|---|
 | Entrada | E-commerce Web App, Admin Web App (Angular), Load Balancer, Spring Cloud Gateway, OAuth2 | API Gateway, BFF, API Composition, Service Discovery, Load Balancing |
 | Rede | Amazon VPC, subnets públicas e privadas, Internet Gateway, NAT Gateway | |
-| Microsserviços | Ordering, Product Catalog, Billing, Billing Scheduler, Notifications, Insights, Auth Server | Bounded Context, Aggregate, Domain Event, bancos separados por contexto |
-| Execução | Amazon EKS com node groups EC2, HPA e Helm, Spring Boot | Arquitetura Hexagonal, Circuit Breaker, Retry, Timeout, Health Check |
-| Eventos | Amazon MSK (Kafka), Debezium | Saga, Transactional Outbox, Event Notification, CDC, Idempotência, Dead Letter |
+| Microsserviços | Ordering, Product Catalog, Billing, Notifications, Insights, Auth Server | Bounded Context, Aggregate, Domain Event, bancos separados por contexto |
+| Execução | Amazon EKS com node groups EC2, HPA e Helm, AWS Lambda, Spring Boot | Arquitetura Hexagonal, Circuit Breaker, Retry, Timeout, Health Check |
+| Eventos | Amazon SNS, Amazon SQS | Publish/Subscribe, Fan-out, Transactional Outbox, Idempotência, Dead Letter Queue |
+| Orquestração | AWS Step Functions, AWS Lambda, Amazon EventBridge | Saga orquestrada, tarefas agendadas |
 | Dados | Amazon RDS (PostgreSQL), Amazon DocumentDB (API do MongoDB), ElastiCache (Valkey), Amazon S3 | |
 | Segurança e configuração | AWS IAM, AWS ACM, Secrets Manager, Parameter Store | |
-| Infraestrutura e entrega | OpenTofu, Docker, GitLab CI/CD | |
-| Observabilidade | OpenTelemetry, Prometheus, Grafana, Loki, Tempo | |
+| Infraestrutura e entrega | AWS CloudFormation, Docker, GitLab CI/CD | |
+| Observabilidade | Amazon CloudWatch | |
 
 **Stack atual:** Java 21, Spring Boot 3, Gradle, JUnit
 
